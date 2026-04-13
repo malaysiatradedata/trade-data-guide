@@ -12,3 +12,9 @@ https://malaysiatradedata.com/china-import-export-data/
 
 Sri Lanka Import Data:
 https://malaysiatradedata.com/sri-lanka-import-data/
+
+## Benefits of Trade Data
+
+- Identify high demand products  
+- Find global buyers and suppliers  
+- Analyze international market trends  
