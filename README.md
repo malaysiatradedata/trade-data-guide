@@ -21,12 +21,6 @@ exporter list, importer list and trade records for 56+ countries.
 
 📞 Phone: +(130) 72056600
 
-China Import Export Data:
-https://malaysiatradedata.com/china-import-export-data/
-
-Sri Lanka Import Data:
-https://malaysiatradedata.com/sri-lanka-import-data/
-
 ## Sample Data
 
 See our [Kaggle Dataset](https://www.kaggle.com/datasets/malaysiatradedata/malaysia-import-export-trade-data-2025) 
